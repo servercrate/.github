@@ -11,26 +11,26 @@ Private. Cryptographic. No egress fees.
 
 ---
 
-We build encrypted offsite backup infrastructure for sysadmins, homelabs, and developers who take recovery seriously. Every repository is end-to-end encrypted by the client before it ever leaves your machine — we hold ciphertext only.
+We build encrypted offsite backup infrastructure for sysadmins, homelabs, and developers who take recovery seriously. Every Restic vault is encrypted on your machine before anything is uploaded, so we hold ciphertext only.
 
 ### What we ship publicly
 
 | Repo | What it is |
 |------|------------|
-| [`restic-toolkit`](https://github.com/servercrate/restic-toolkit) | Production-grade Restic helpers, host pubkey, and example configs. Works with any Restic backend — not just ours. |
+| [`restic-toolkit`](https://github.com/servercrate/restic-toolkit) | Restic helper scripts, a restore drill and systemd units. Works with any Restic backend — not just ours. |
 
 ### How we operate
 
-- **Zero-knowledge by construction.** Passphrases never touch our infrastructure.
-- **Bitcoin payments via self-hosted [BTCPay](https://btcpayserver.org/).** No third-party processor on the payment path.
-- **Published warrant canary** signed with our team PGP key, rotated on a fixed schedule.
-- **Per-user ZFS datasets** with append-only repository options for ransomware-resistant offsite copies.
+- **Zero-knowledge Restic vaults.** Your encryption password never touches our infrastructure.
+- **Bitcoin payments via self-hosted [BTCPay](https://btcpayserver.org/).** Card and PayPal work too.
+- **Published warrant canary** signed every month with our team PGP key.
+- **One isolated vault per customer** on ZFS, with an append-only backup key and daily storage snapshots kept 14 days.
 - **Engineering-first support** — direct, technical, on the record.
 
 ### Contact
 
 - General: hello@servercrate.net
-- Security: security@servercrate.net (PGP `AAB2 A06A E5F9 1879 B565 4584 C1B0 7D4D F41C B15F`)
+- Security: security@servercrate.net (PGP `AAB2 A06A E5F9 187B 9565 4584 C1B0 7D4D F41C B15F`)
 
 ---
 
